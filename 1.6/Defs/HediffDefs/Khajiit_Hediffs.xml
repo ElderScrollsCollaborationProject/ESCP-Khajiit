@@ -2,23 +2,27 @@
 <Defs>
 
     <HediffDef>
-        <defName>ESCP_Hediff_Khajiit_MoonStride</defName>
+        <defName>ESCP_Hediff_Khajiit_NightEye</defName>
         <hediffClass>HediffWithComps</hediffClass>
-        <label>moon stride</label>
-        <description>This Khajiit is moving on moonlight.</description>
+        <label>Night Eye</label>
+        <description>This Khajiit is seeing in the dark as well as in daylight.</description>
         <defaultLabelColor>(0.75, 0.75, 0.95)</defaultLabelColor>
         <isBad>false</isBad>
         <initialSeverity>1</initialSeverity>
         <comps>
             <li Class="HediffCompProperties_Disappears">
-                <disappearsAfterTicks>1800~1800</disappearsAfterTicks>
+                <disappearsAfterTicks>3600~3600</disappearsAfterTicks>
             </li>
         </comps>
         <stages>
             <li>
                 <statOffsets>
-                    <MeleeDodgeChance>6</MeleeDodgeChance>
-                    <MoveSpeed>0.5</MoveSpeed>
+                    <ShootingAccuracyOutdoorsDarkOffset>0.25</ShootingAccuracyOutdoorsDarkOffset>
+                    <ShootingAccuracyIndoorsDarkOffset>0.25</ShootingAccuracyIndoorsDarkOffset>
+                    <MeleeHitChanceOutdoorsDarkOffset>0.1</MeleeHitChanceOutdoorsDarkOffset>
+                    <MeleeHitChanceIndoorsDarkOffset>0.1</MeleeHitChanceIndoorsDarkOffset>
+                    <MeleeDodgeChanceOutdoorsDarkOffset>0.1</MeleeDodgeChanceOutdoorsDarkOffset>
+                    <MeleeDodgeChanceIndoorsDarkOffset>0.1</MeleeDodgeChanceIndoorsDarkOffset>
                 </statOffsets>
             </li>
         </stages>
